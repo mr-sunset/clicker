@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <title>Clicker</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="data:image/png;base64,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">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+            :root {
+                --main: #36D9A2;
+                --main-active: #2DBA8B;
+            }
+
+            body {
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                align-items: center;
+                margin: 0;
+                height: 100vh;
+                
+                font-family: "Ubuntu", "Helvetica", "Arial", sans-serif;
+                
+                background: white;
+            }
+            
+            header h1 {
+                margin: 0;
+                position: absolute;
+                top: 20px;
+                left: 20px;
+            }
+            
+            #reset {
+                position: absolute;
+                top: 20px;
+                right: 20px;
+                
+                padding: 10px;
+                                
+                border-radius: 6px;
+                border: none;
+                
+                box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+                
+                background: var(--main);
+                color: white;
+                
+                cursor: pointer;
+            }
+            
+            #reset:active {
+                background: var(--main-active);
+            }
+
+            #counter {
+                font-size: 80px;
+                font-weight: 600;
+            }
+            
+            #clicker {
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                
+                width: 100vw;
+                height: 100px;
+                
+                border-radius: none;
+                border: none;
+                
+                font-size: 21px;
+                
+                background: var(--main);
+                color: white;
+                
+                box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+                
+                cursor: pointer;
+            }
+            
+            #clicker:active {
+                background: var(--main-active);
+            }
+        </style>
+    </head>
+    
+    <body>
+        <header>
+            <h1>Clicker</h1>
+            <button id="reset">Reset</button>
+        </header>
+
+        <main>
+            <span id="counter">0</span>
+            <button id="clicker">Click Me</button>
+        </main>
+        
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const counter = document.getElementById('counter');
+                const clicker = document.getElementById('clicker');
+                const reset = document.getElementById('reset');
+                let count = parseInt(localStorage.getItem('count'), 10) || 0;
+    counter.textContent = count;
+                
+                clicker.addEventListener('mousedown', increment);
+                clicker.addEventListener('mouseup', increment);
+                clicker.addEventListener('touchstart', increment);
+                clicker.addEventListener('touchend', increment);
+                clicker.addEventListener('keydown', increment);
+                clicker.addEventListener('keyup', increment);
+                
+                reset.addEventListener("click", () => {
+                    count = 0;
+                    counter.textContent = count;
+                });
+                
+                function increment() {
+                    count++;
+                    counter.textContent = count;
+                    localStorage.setItem('count', count)
+                }
+            })
+        </script>
+    </body>
+</html><!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <title>Clicker</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="data:image/png;base64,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">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+            :root {
+                --main: #36D9A2;
+                --main-active: #2DBA8B;
+            }
+
+            body {
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                align-items: center;
+                margin: 0;
+                height: 100vh;
+                
+                font-family: "Ubuntu", "Helvetica", "Arial", sans-serif;
+                
+                background: white;
+            }
+            
+            header h1 {
+                margin: 0;
+                position: absolute;
+                top: 20px;
+                left: 20px;
+            }
+            
+            #reset {
+                position: absolute;
+                top: 20px;
+                right: 20px;
+                
+                padding: 10px;
+                                
+                border-radius: 6px;
+                border: none;
+                
+                box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+                
+                background: var(--main);
+                color: white;
+                
+                cursor: pointer;
+            }
+            
+            #reset:active {
+                background: var(--main-active);
+            }
+
+            #counter {
+                font-size: 80px;
+                font-weight: 600;
+            }
+            
+            #clicker {
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                
+                width: 100vw;
+                height: 100px;
+                
+                border-radius: none;
+                border: none;
+                
+                font-size: 21px;
+                
+                background: var(--main);
+                color: white;
+                
+                box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+                
+                cursor: pointer;
+            }
+            
+            #clicker:active {
+                background: var(--main-active);
+            }
+        </style>
+    </head>
+    
+    <body>
+        <header>
+            <h1>Clicker</h1>
+            <button id="reset">Reset</button>
+        </header>
+
+        <main>
+            <span id="counter">0</span>
+            <button id="clicker">Click Me</button>
+        </main>
+        
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const counter = document.getElementById('counter');
+                const clicker = document.getElementById('clicker');
+                const reset = document.getElementById('reset');
+                let count = parseInt(localStorage.getItem('count'), 10) || 0;
+    counter.textContent = count;
+                
+                clicker.addEventListener('mousedown', increment);
+                clicker.addEventListener('mouseup', increment);
+                clicker.addEventListener('touchstart', increment);
+                clicker.addEventListener('touchend', increment);
+                clicker.addEventListener('keydown', increment);
+                clicker.addEventListener('keyup', increment);
+                
+                reset.addEventListener("click", () => {
+                    count = 0;
+                    counter.textContent = count;
+                });
+                
+                function increment() {
+                    count++;
+                    counter.textContent = count;
+                    localStorage.setItem('count', count)
+                }
+            })
+        </script>
+    </body>
+</html>
